@@ -1,0 +1,7 @@
+/target
+.DS_Store
+*.swp
+.env
+
+# Local config — never commit real backends
+mcp-cli.config.json
